@@ -1,0 +1,76 @@
+{
+  "farfetch": {
+    "retailer": "Farfetch UK",
+    "url": "https://www.farfetch.com/uk/shopping/men/woolrich-fair-isle-zip-up-cardigan-item-38032402.aspx",
+    "monitor_type": "price_drop",
+    "target_size": "L",
+    "in_stock": null,
+    "current_price": null,
+    "lowest_price": null,
+    "currency": "GBP",
+    "available_sizes": [],
+    "extraction_method": "",
+    "last_checked": "2026-12-10T18:20:58.084555+00:00",
+    "last_status": "blocked",
+    "last_error": "HTTP 403 response (access restricted or rate-limited)",
+    "last_notified": null
+  },
+  "cettire": {
+    "retailer": "Cettire UK",
+    "url": "https://www.cettire.com/uk/products/woolrich-fair-isle-intarsia-zip-up-cardigan-969226194/cmVhY3Rpb24vcHJvZHVjdDpMYnV2amhtd291cm53R1R4dg%3D%3D",
+    "monitor_type": "back_in_stock",
+    "target_size": "L",
+    "in_stock": null,
+    "current_price": null,
+    "lowest_price": null,
+    "currency": "GBP",
+    "available_sizes": [],
+    "extraction_method": "",
+    "last_checked": "2026-12-10T18:20:59.638942+00:00",
+    "last_status": "blocked",
+    "last_error": "HTTP 403 response (access restricted or rate-limited)",
+    "last_notified": null
+  },
+  "miinto": {
+    "retailer": "Miinto UK",
+    "url": "https://www.miinto.co.uk/p-collared-cardigan-66231082-9d6d-421b-b756-6320d80a2d75",
+    "monitor_type": "back_in_stock",
+    "target_size": "L",
+    "in_stock": false,
+    "current_price": 320.5,
+    "lowest_price": null,
+    "currency": "GBP",
+    "available_sizes": [
+      "M",
+      "XL"
+    ],
+    "extraction_method": "dom",
+    "last_checked": "2026-12-10T18:21:03.108864+00:00",
+    "last_status": "ok",
+    "last_error": null,
+    "last_notified": null
+  },
+  "woolrich": {
+    "retailer": "Woolrich UK",
+    "url": "https://www.woolrich.com/gb/en/fair-isle-wool-and-alpaca-full-zip-cardigan-CFWOKN2083MRUF5099_8330.html?size=L&utm_source=google_shopping&utm_medium=organic&utm_content=CFWOKN2083MRUF5099_8330_3XL",
+    "monitor_type": "price_change",
+    "target_size": "L",
+    "in_stock": true,
+    "current_price": 480.0,
+    "lowest_price": 480.0,
+    "currency": "GBP",
+    "available_sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "extraction_method": "dom+json-ld",
+    "last_checked": "2026-12-10T18:21:30.914880+00:00",
+    "last_status": "ok",
+    "last_error": null,
+    "last_notified": null
+  }
+}
