@@ -32,7 +32,7 @@ jobs:
 
       - name: Get installed Playwright version
         id: playwright-version
-        run: echo "version=$(python -c 'import importlib.metadata; print(importlib.metadata.version(\"playwright\"))')" >> "$GITHUB_OUTPUT"
+        run: echo "version=$(python -c 'import importlib.metadata; print(importlib.metadata.version("playwright"))')" >> "$GITHUB_OUTPUT"
 
       - name: Cache Playwright Chromium browser
         id: playwright-cache
@@ -43,9 +43,7 @@ jobs:
 
       - name: Install Playwright Chromium & system deps
         run: |
-          if [ "${{ steps.playwright-cache.outputs.cache-hit }}" != "true" ]; then
-            playwright install chromium
-          fi
+          playwright install chromium
           playwright install-deps chromium
 
       - name: Run price & stock check
