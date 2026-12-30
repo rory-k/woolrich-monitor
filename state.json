@@ -10,7 +10,7 @@
     "currency": "GBP",
     "available_sizes": [],
     "extraction_method": "",
-    "last_checked": "2026-12-30T03:47:51.868596+00:00",
+    "last_checked": "2026-12-30T11:42:50.208899+00:00",
     "last_status": "blocked",
     "last_error": "HTTP 403 response (access restricted or rate-limited)",
     "last_notified": null
@@ -26,7 +26,7 @@
     "currency": "GBP",
     "available_sizes": [],
     "extraction_method": "",
-    "last_checked": "2026-12-30T03:47:53.081959+00:00",
+    "last_checked": "2026-12-30T11:42:51.497271+00:00",
     "last_status": "blocked",
     "last_error": "HTTP 403 response (access restricted or rate-limited)",
     "last_notified": null
@@ -37,14 +37,14 @@
     "monitor_type": "back_in_stock",
     "target_size": "L",
     "in_stock": false,
-    "current_price": 322.5,
+    "current_price": 320.5,
     "lowest_price": null,
     "currency": "GBP",
     "available_sizes": [
       "M"
     ],
     "extraction_method": "dom",
-    "last_checked": "2026-12-30T03:47:56.658492+00:00",
+    "last_checked": "2026-12-30T11:42:55.822760+00:00",
     "last_status": "ok",
     "last_error": null,
     "last_notified": null
@@ -67,7 +67,7 @@
       "3XL"
     ],
     "extraction_method": "dom+json-ld",
-    "last_checked": "2026-12-30T03:48:20.960573+00:00",
+    "last_checked": "2026-12-30T11:43:21.800370+00:00",
     "last_status": "ok",
     "last_error": null,
     "last_notified": null
