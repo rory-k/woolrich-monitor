@@ -10,7 +10,7 @@
     "currency": "GBP",
     "available_sizes": [],
     "extraction_method": "",
-    "last_checked": "2026-12-31T14:59:03.739849+00:00",
+    "last_checked": "2026-12-31T21:18:47.181216+00:00",
     "last_status": "blocked",
     "last_error": "HTTP 403 response (access restricted or rate-limited)",
     "last_notified": null
@@ -26,7 +26,7 @@
     "currency": "GBP",
     "available_sizes": [],
     "extraction_method": "",
-    "last_checked": "2026-12-31T14:59:04.938210+00:00",
+    "last_checked": "2026-12-31T21:18:48.210108+00:00",
     "last_status": "blocked",
     "last_error": "HTTP 403 response (access restricted or rate-limited)",
     "last_notified": null
@@ -44,7 +44,7 @@
       "M"
     ],
     "extraction_method": "dom",
-    "last_checked": "2026-12-31T14:59:09.182749+00:00",
+    "last_checked": "2026-12-31T21:18:52.042769+00:00",
     "last_status": "ok",
     "last_error": null,
     "last_notified": null
@@ -67,7 +67,7 @@
       "3XL"
     ],
     "extraction_method": "dom+json-ld",
-    "last_checked": "2026-12-31T14:59:35.286649+00:00",
+    "last_checked": "2026-12-31T21:19:17.424953+00:00",
     "last_status": "ok",
     "last_error": null,
     "last_notified": null
